@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cn-ai-api
+    env: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/index.js
+    envVars:
+      - key: WALLET_ADDRESS
+        value: 0x你的Base链钱包地址
+      - key: DEEPSEEK_KEY
+        value: sk-b269c647fd234a4e8d60015325aa6456
